@@ -33,3 +33,4 @@ jobs:
           # tauri-action only auto-detects the tag on "release" events;
           # for tag pushes we must pass it explicitly. Empty on main.
           tagName: ${{ startsWith(github.ref, 'refs/tags/') && github.ref_name }}
+          releaseName: ${{ startsWith(github.ref, 'refs/tags/') && github.ref_name }}
