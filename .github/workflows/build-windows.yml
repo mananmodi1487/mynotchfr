@@ -5,6 +5,11 @@ on:
     tags: ["v*"]
     branches: ["main"]
 
+permissions:
+  # tauri-action creates the GitHub Release and uploads installer assets.
+  contents: write
+  packages: read
+
 jobs:
   build-windows:
     runs-on: windows-latest
