@@ -10,10 +10,6 @@
 
 ## Features
 
-
-
-## Features
-
 - Floating "dynamic island" notch with expandable panels
 - Quick hardware controls panel
 - Media panel with synced lyrics and album art
