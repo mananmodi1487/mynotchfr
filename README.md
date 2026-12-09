@@ -1,6 +1,11 @@
 <div align="center">
   <h1>MyNotchFR</h1>
   <p>Interactive Dynamic Island &amp; desktop notch utility for Windows.</p>
+</div>## Features
+
+<div align="center">
+<a href="https://mananmodi1487.github.io/mananmodi1487/?repo=mynotchfr"><img src="https://raw.githubusercontent.com/mananmodi1487/mananmodi1487/main/assets/project-mynotch.svg" alt="MyNotchFR interactive 3D system map preview" width="100%" /></a>
+<p><a href="https://mananmodi1487.github.io/mananmodi1487/?repo=mynotchfr"><strong>OPEN INTERACTIVE 3D SYSTEM MAP ↗</strong></a><br/><sub>Drag modules · orbit the scene · zoom · inspect source files</sub></p>
 </div>
 
 ## Features
